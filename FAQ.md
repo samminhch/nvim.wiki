@@ -21,6 +21,10 @@ theme in `nvim/lua/samminhch/plugins/everforest.lua` by deleting that file.
 Neovim. `gO` opens up the table of contents, `<ctrl>]` (or `<shift>K`) jumps to 
 a subject, and `<ctrl>o` jumps back to the previous place you were at.
 
+### How do I install ___ package for Neovim's LSP/debugger/etc..
+
+Try running `:MasonInstall`, or `:Mason` to install packages you like :)
+
 ### How do I configure LSPs for a programming language?
 
 LSP configurations are located in `nvim/lua/samminhch/plugins/lsp.lua` at
