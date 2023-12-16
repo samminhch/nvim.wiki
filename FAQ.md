@@ -26,13 +26,13 @@ a subject, and `<ctrl>o` jumps back to the previous place you were at.
 LSP configurations are located in `nvim/lua/samminhch/plugins/lsp.lua` at
 
 ```lua
-    {
-        "neovim/nvim-lspconfig",
-        -- extra configuration things that you don't need to read
-        config = function()
-            -- config begin
-        end
-    },
+{
+    "neovim/nvim-lspconfig",
+    -- extra configuration things that you don't need to read
+    config = function()
+        -- config begin
+    end
+},
 ```
 
 `:help lspconfig-all` can help you find the appropriate configurations and
