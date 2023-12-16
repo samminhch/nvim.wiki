@@ -27,7 +27,7 @@ a subject, and `<ctrl>o` jumps back to the previous place you were at.
 setup for your language. I have these languages already set up:
 
 - C/C++ (via. clangd)
-- Java
+- Java (via. [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls))
 - Arduino (with C++ support)
 - Lua (with NeoVim api support)
 - LaTeX (via. TexLab)
