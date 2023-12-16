@@ -23,7 +23,19 @@ a subject, and `<ctrl>o` jumps back to the previous place you were at.
 
 ### How do I configure LSPs for a programming language?
 
-`:help lspconfig-all` Can help you find the appropriate configurations and
+LSP configurations are located in `nvim/lua/samminhch/plugins/lsp.lua` at
+
+```lua
+    {
+        "neovim/nvim-lspconfig",
+        -- extra configuration things that you don't need to read
+        config = function()
+            -- config begin
+        end
+    },
+```
+
+`:help lspconfig-all` can help you find the appropriate configurations and
 setup for your language. I have these languages already set up:
 
 - C/C++ (via. clangd)
@@ -36,4 +48,4 @@ setup for your language. I have these languages already set up:
 
 ### Where do I submit complaints / suggestions for this project?
 
-Feel free to make a GitHub issue, and I'll see what I can do about it :)
+Feel free to [make a GitHub issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue), and I'll see what I can do about it :)
