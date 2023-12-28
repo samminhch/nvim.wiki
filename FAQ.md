@@ -2,7 +2,7 @@
 
 ### What keybind does ___?
 
-Press `<space>sk` (`<space>` is the leader key, by the way) to take a look at 
+Press `<leader>sk` (`<space>` is the leader key, by the way) to take a look at 
 all the mapped keybinds Neovim has. Additionally, the `WhichKey` plugin that's 
 installed will tell you what keyboard shortcuts are available as you're typing 
 out the shortcut themselves.
@@ -11,9 +11,9 @@ To try it out, try starting an action like `<space>`
 
 ### How do I change my theme?
 
-Install a theme plugin into `nvim/lua/samminhch/plugins`, and follow the 
+Install a theme plugin into `nvim/lua/plugins`, and follow the 
 appropriate instructions to set that theme. You can disable the Everforest
-theme in `nvim/lua/samminhch/plugins/everforest.lua` by deleting that file.
+theme in `nvim/lua/plugins/everforest.lua` by deleting that file.
 
 ### How do I navigate through the help documents?
 
@@ -25,16 +25,26 @@ a subject, and `<ctrl>o` jumps back to the previous place you were at.
 
 Try running `:MasonInstall`, or `:Mason` to install packages you like :)
 
+The keybinding for Mason is `<leader>m` by the way 😊
+
 ### How do I configure LSPs for a programming language?
 
-LSP configurations are located in `nvim/lua/samminhch/plugins/lsp.lua` at
+LSP configurations are located in `nvim/lua/plugins/lsp.lua` at
 
 ```lua
 {
-    "neovim/nvim-lspconfig",
+    "williamboman/mason-lspconfig.nvim", -- Optional
     -- extra configuration things that you don't need to read
     config = function()
-        -- config begin
+        -- ...
+        mason_lspconfig.setup(vim.tbl_extend("keep", opts, {
+            -- ...
+            lsp_server = function()
+                lspconfig.lsp_server.setup({
+                    -- setup options
+                })
+            end
+        })
     end
 },
 ```
